@@ -1,0 +1,5 @@
+LEGION FC — versión web estática
+
+Abrí index.html con el navegador. Conservá la carpeta assets y todos los HTML, CSS y JS juntos. Para GitHub Pages, subí el contenido de esta carpeta a la raíz del repositorio.
+
+Se recuperaron las dos páginas y las tres noticias publicadas del respaldo de WordPress, junto con las imágenes originales. Se reconstruyó el diseño de Astra/Spectra en HTML y CSS, con navegación móvil. Las fuentes Montserrat y Source Sans Pro se usan si están instaladas; en caso contrario se usa Arial. Las redes sociales en el respaldo no tenían URLs; los iconos son decorativos. El botón Comprar Online conserva el enlace externo original. No se incluyen base de datos, cuentas, administración ni funciones de WordPress; no se publican los datos privados del respaldo. Las estadísticas son las del sitio original y no son datos actualizados.
